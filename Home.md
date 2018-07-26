@@ -14,9 +14,9 @@ and the ScummC programming language is modeled after C (hence the name).
 
 ## Current status
 
-ScummC version 0.2.0 has been released as of 12-Apr-2008. The newly added 
-demo game OpenQuest is now [[playable in ScummVM|ScummC Screenshots]]. Both
-releases are available for [[download|ScummC Releases and Git Repository]].
+ScummC version 0.2.1 has been released as of 26-Jul-2018, including OpenQuest,
+a demo game [[playable in ScummVM|ScummC Screenshots]]. Both releases are
+available for [[download|ScummC Releases and Git Repository]].
 
 Most of the features offered by SCUMM v6 are now supported, and it is 
 possible to build small, but fully playable SCUMM games. However, there is 

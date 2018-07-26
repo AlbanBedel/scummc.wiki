@@ -1,5 +1,10 @@
 ## Current ScummC release
 
+* Download:[0.2.1](../releases/download/v0.2.1/scummc-0.2.1.tar.gz) - 26-Jul-2018 20:49
+
+Maintenance release. This release mostly contains bug fixes, in particular to allow
+building with current toolchains.
+
 * Download:[0.2.0](../releases/download/v0.2.0/scummc-0.2.0.tar.gz) - 12-Apr-2008 17:30
 
 After 3 years, it's finally out! The first free SCUMM compiler!
